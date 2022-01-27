@@ -1,4 +1,4 @@
-[Back To Home](/Home)
+[Back To Home](https://github.com/mah87/Pages/wiki)
 # Power Platform
 1. [Tenancies](#Tenancies)
 2. [Data Integration](#Data-Integration)
