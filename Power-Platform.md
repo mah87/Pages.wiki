@@ -1,10 +1,10 @@
 # Power Platform
 # Table of Contents
-1. [Tenancies](##Tenancies)
-2. [Data Integration](##Data-Integration)
-3. [Security](##Security)
-4. [Power Automate](##Power-Automate)
-5. [ALM](##ALM)
+1. [Tenancies](#Tenancies)
+2. [Data Integration](#Data-Integration)
+3. [Security](#Security)
+4. [Power Automate](#Power-Automate)
+5. [ALM](#ALM)
 
 
 ## Tenancies
