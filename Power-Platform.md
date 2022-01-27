@@ -1,5 +1,5 @@
+[Back To Home](/Home)
 # Power Platform
-# Table of Contents
 1. [Tenancies](#Tenancies)
 2. [Data Integration](#Data-Integration)
 3. [Security](#Security)
