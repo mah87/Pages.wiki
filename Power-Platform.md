@@ -1,0 +1,24 @@
+# Power Platform
+# Table of Contents
+1. [Tenancies](##Tenancies)
+2. [Data Integration](##Data-Integration)
+3. [Security](##Security)
+4. [Power Automate](##Power-Automate)
+5. [ALM](##ALM)
+
+
+## Tenancies
+- https://docs.microsoft.com/en-us/learn/modules/designing-power-platform-deployments/4-multi-tenant-multi-instance-deployments
+
+## Data Integration
+- https://docs.microsoft.com/en-us/power-platform/admin/data-integrator
+
+## Security
+- asdfsdf
+
+## Power Automate
+- [Full Course](https://www.youtube.com/watch?v=1p5kI7SYz4Q)
+
+## ALM
+### Solutions
+- https://benediktbergmann.eu/2022/01/18/dataverse-solutions-explained/
