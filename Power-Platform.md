@@ -3,7 +3,7 @@
 1. [Tenancies](#Tenancies)
 2. [Data Integration](#Data-Integration)
 3. [Security](#Security)
-4. [Power Automate](#Power-Automate)
+4. [Power Automate / Cloud Flows](#Power-Automate)
 5. [ALM](#ALM)
 
 
@@ -18,6 +18,7 @@
 
 ## Power Automate
 - [Full Course](https://www.youtube.com/watch?v=1p5kI7SYz4Q)
+- [Coding Standards] (https://github.com/MattCollins-Jones/PowerAutomateArtemisFramework/wiki/Cloud-Flow-Coding-Standards)
 
 ## ALM
 ### Solutions
