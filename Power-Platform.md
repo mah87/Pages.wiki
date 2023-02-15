@@ -18,7 +18,7 @@
 
 ## Power Automate
 - [Full Course](https://www.youtube.com/watch?v=1p5kI7SYz4Q)
-- [Coding Standards] (https://github.com/MattCollins-Jones/PowerAutomateArtemisFramework/wiki/Cloud-Flow-Coding-Standards)
+- [Coding Standards](https://github.com/MattCollins-Jones/PowerAutomateArtemisFramework/wiki/Cloud-Flow-Coding-Standards)
 
 ## ALM
 ### Solutions
