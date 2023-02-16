@@ -7,7 +7,7 @@ The orchestration pattern is a design pattern used in serverless computing to co
 ### How To:
 1. Install the Durable Functions extension for your Azure Functions app. Create a new Durable Function by adding a new function with the type `DurableOrchestration`.
 
-````
+````CS
 [FunctionName("MyOrchestrator")]
 public static async Task<string> RunOrchestrator(
     [OrchestrationTrigger] DurableOrchestrationContext context)
@@ -22,7 +22,7 @@ public static async Task<string> RunOrchestrator(
 
 2. Add an activity function that performs a specific task within the workflow.
 
-````
+````CS
 [FunctionName("MyActivity")]
 public static string RunActivity([ActivityTrigger] string input)
 {
@@ -35,7 +35,7 @@ public static string RunActivity([ActivityTrigger] string input)
 
 3. Call the Durable Function to start the workflow.
 
-````
+````CS
 [FunctionName("MyFunction")]
 public static async Task<IActionResult> Run(
     [HttpTrigger(AuthorizationLevel.Anonymous, "get", "post", Route = null)] HttpRequest req,
@@ -51,7 +51,7 @@ Once the workflow is started, the Durable Functions extension manages the state 
 
 The Orchestrator can call multiple tasks *sequentially* and can feed output from one into the other one
 For example:
-````
+````CS
 [FunctionName("MyOrchestrator")]
 public static async Task<string> RunOrchestrator(
     [OrchestrationTrigger] DurableOrchestrationContext context)
@@ -93,7 +93,7 @@ public static string RunActivity3([ActivityTrigger] string input3)
 NOTE: In this example all the tasks were synchronous, be sure to use async/await model in case the tasks are to be executed asynchronously.
 
 Similarly, the orchestrator can execute tasks in parallel as seen in the example below:
-````
+````CS
 [FunctionName("MyOrchestrator")]
 public static async Task<string> RunOrchestrator(
     [OrchestrationTrigger] DurableOrchestrationContext context)
