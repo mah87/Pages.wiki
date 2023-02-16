@@ -5,6 +5,7 @@
 3. [Security](#Security)
 4. [Power Automate / Cloud Flows](#Power-Automate)
 5. [ALM](#ALM)
+6. [Plugins]
 
 
 ## Tenancies
