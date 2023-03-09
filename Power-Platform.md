@@ -6,6 +6,7 @@
 4. [Power Automate / Cloud Flows](#Power-Automate)
 5. [ALM](#ALM)
 6. [Plugins]
+7. [Product Catalog](#Product-Catalog)
 
 
 ## Tenancies
@@ -20,6 +21,9 @@
 ## Power Automate
 - [Full Course](https://www.youtube.com/watch?v=1p5kI7SYz4Q)
 - [Coding Standards](https://github.com/MattCollins-Jones/PowerAutomateArtemisFramework/wiki/Cloud-Flow-Coding-Standards)
+
+## Product Catalog
+- [Understanding the Dynamics 365 Product Catalog](https://www.encorebusiness.com/blog/understanding-the-dynamics-365-product-catalog-introduction/)
 
 ## ALM
 ### Solutions
